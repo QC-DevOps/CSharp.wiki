@@ -2,7 +2,7 @@
 1. Navigate to Tools > Options > NuGet Package Manager > Package Sources.
 1. Click the + symbol in the upper right corner to add a new feed.
 1. In the Name field type "Sedona NuGet"
-1. In the Source field type "\\st-dfs.sedonatek.com\Networking\NuGet"
+1. In the Source field type `\\st-dfs.sedonatek.com\Networking\NuGet`
 1. Click OK.
 
 ![](https://github.com/QC-DevOps/CSharp/blob/master/Wiki/Images/LocalNuget/LocalNuget-1.png)
@@ -49,26 +49,30 @@
 1. In your project for you Class Library, double-click Properties in the Solution Explorer.
 1. Select Build Events on the left.
 1. Click Edit Post-build button.
-1. Type nuget pack "$(ProjectPath)" press return, type nuget push TheNameOfClassLibraryProject.@(VersionNumber).nupkg -source "\\st-dfs.sedonatek.com\Networking\NuGet"
+1. Type `nuget pack "$(ProjectPath)"` press return, type `nuget push TheNameOfClassLibraryProject.@(VersionNumber).nupkg -source "\\st-dfs.sedonatek.com\Networking\NuGet"`
 1. Click OK.
 1. Right-click the project in the solution explorer.
 1. Choose Unload Project.
 1. Right-click the project in the solution explorer again.
 1. Choose Edit TheNameOfClassLibraryProject.csproj
-1. At the top between <PropertyGroup> and </PropertyGroup> paste the following code <GenerateDocumentationFile>true</GenerateDocumentationFile>
+1. At the top between `<PropertyGroup>` and `</PropertyGroup>` paste the following code `<GenerateDocumentationFile>true</GenerateDocumentationFile>`
 1. Scroll to bottom of the config.
-1. Between <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" /> and <PropertyGroup> paste the following code 
- 	  <Target Name="PostBuildMacros">
- 	    <GetAssemblyIdentity AssemblyFiles="$(TargetPath)">
- 	      <Output TaskParameter="Assemblies" ItemName="Targets" />
- 	    </GetAssemblyIdentity>
- 	    <ItemGroup>
- 	      <VersionNumber Include="@(Targets->'%(Version)')" />
- 	    </ItemGroup>
- 	  </Target>
-1. Between <PropertyGroup> and <PostBuildEvent>nuget pack "$(ProjectPath)" paste the following code
- 	    <PostBuildEventDependsOn>
- 	      $(PostBuildEventDependsOn);
- 	      PostBuildMacros;
- 	    </PostBuildEventDependsOn>
+1. Between `<Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />` and `<PropertyGroup>` paste the following code 
+```
+<Target Name="PostBuildMacros">
+    <GetAssemblyIdentity AssemblyFiles="$(TargetPath)">
+        <Output TaskParameter="Assemblies" ItemName="Targets" />
+    </GetAssemblyIdentity>
+    <ItemGroup>
+        <VersionNumber Include="@(Targets->'%(Version)')" />
+    </ItemGroup>
+</Target>
+```
+1. Between `<PropertyGroup>` and `<PostBuildEvent>nuget pack "$(ProjectPath)"` paste the following code
+```
+<PostBuildEventDependsOn>
+    $(PostBuildEventDependsOn);
+    PostBuildMacros;
+</PostBuildEventDependsOn>
+```
 1. Save and reload the project.
