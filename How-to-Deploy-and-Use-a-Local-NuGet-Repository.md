@@ -1,10 +1,11 @@
-Subscribe to NuGet Feed
+# Subscribe to NuGet Feed
+1. Navigate to Tools > Options > NuGet Package Manager > Package Sources.
+1. Click the + symbol in the upper right corner to add a new feed.
+1. In the Name field type "Sedona NuGet"
+1. In the Source field type "\\st-dfs.sedonatek.com\Networking\NuGet"
+1. Click OK.
 
-	1. Navigate to Tools > Options > NuGet Package Manager > Package Sources.
-	2. Click the + symbol in the upper right corner to add a new feed.
-	3. In the Name field type "Sedona NuGet"
-	4. In the Source field type "\\st-dfs.sedonatek.com\Networking\NuGet"
-	5. Click OK.
+![](https://github.com/QC-DevOps/CSharp/blob/master/Wiki/Images/LocalNuget/LocalNuget-1.png)
 
 
 	
