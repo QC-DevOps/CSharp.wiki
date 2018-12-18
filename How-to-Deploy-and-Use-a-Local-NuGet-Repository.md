@@ -68,11 +68,11 @@
     </ItemGroup>
 </Target>
 ```
-1. Between `<PropertyGroup>` and `<PostBuildEvent>nuget pack "$(ProjectPath)"` paste the following code
+13. Between `<PropertyGroup>` and `<PostBuildEvent>nuget pack "$(ProjectPath)"` paste the following code 
 ```
 <PostBuildEventDependsOn>
     $(PostBuildEventDependsOn);
     PostBuildMacros;
 </PostBuildEventDependsOn>
 ```
-1. Save and reload the project.
+14. Save and reload the project.
