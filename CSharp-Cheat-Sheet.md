@@ -202,16 +202,16 @@ for (int i = 0; i < 10; i++)
 }
 ```
 
-* i - Any variable name
+* `i` - Any variable name
 * 1st part - counter declaration, can be initialized to any number
 * 2nd part - condition, can be any expression that equates to a bool
-* 3rd part - increment i++ / decrement i--, can step more than 1 using +=,
+* 3rd part - increment `i++` / decrement `i--`, can step more than 1 using `+=`,
 
 ```css
 string[] names = new string[] { "Wolverine", "Cyclops", "Professor X", "Phoenix" };
 for (int i = 0; i < names.Length; i++)
 {
-    // Cna search for a specific value
+    // Can search for a specific value
     if (names[i] == "Professor X")
     {
         // Do something here
@@ -223,25 +223,32 @@ for (int i = 0; i < names.Length; i++)
 
 
 ## Looping with the while and do ... while Iteration Statements
-Random randon = new Random();
-// random.Next(lowerBounds, upperBounds)
-random.Next(1, 100); // returns a value between 1 and 100
-// If someExpression is already false, this will never execute
-while(someExpression) {
+Returns a value between 1 and 100
+```css
+Random randon = new Random(); 
+random.Next(lowerBounds, upperBounds)
+random.Next(1, 100);
+```
+
+If someExpression is already false, this will never execute
+```css
+while(someExpression) 
+{
     // Code that would affect whether
     // someExpression is true or false
 }
-// If someExpression is already false, this will run AT LEAST ONCE
+```
+
+If someExpression is already false, this will run AT LEAST ONCE
+```css
 do {
     // Code that would affect whether
     // someExpression is true or false
 } while (someExpression)
+```
 
 
-
-
-Creating Overloaded Methods (CS-ASP_031)
-========================================
+## Creating Overloaded Methods
 Different METHOD SIGNATURE, but same basic function.
 METHOD SIGNATURE ... the number and type of parameters
 Can have different return types.
