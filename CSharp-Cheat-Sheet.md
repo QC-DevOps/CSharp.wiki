@@ -127,8 +127,7 @@ Create and initialize new TimeSpans // Days.Hours:Minutes:Seconds.Milliseconds
 * `TimeSpan myTimeSpan = TimeSpan.Parse("1.2:3:30.5");`
 * `DateTime myBirthday = DateTime.Parse("12/7/1969");`
 * `TimeSpan myAge = DateTime.Now.Subtract(myBirthday);`
-
-More: http://is.gd/timespan
+* More: http://is.gd/timespan
 
 Get individual parts
 * `myAge.Hours`
