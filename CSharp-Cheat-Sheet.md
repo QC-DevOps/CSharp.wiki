@@ -159,14 +159,14 @@ Formatting Currency (More: http://is.gd/formattingcurrency)
 * Indexes are zero based
 
 Declaring Arrays
-`string[] myArray = new string[3];`
+* `string[] myArray = new string[3];`
 
 Declaring and Initializing Arrays
-`string[] myArray = new string[3] { "Moe", "Larry", "Curly" };`
+* `string[] myArray = new string[3] { "Moe", "Larry", "Curly" };`
 
 Setting / Getting Values
-`string myString = myArray[1];` // Retrieve the second element
-`myArray[0] = myString;` // Sets first element
+* `string myString = myArray[1];` // Retrieve the second element
+* `myArray[0] = myString;` // Sets first element
 
 
 ## Multi-Dimensional Arrays
@@ -179,11 +179,9 @@ Same as single dimensional ... just requires more indexes (in dimensions) to get
 
 
 ## Changing the Length of an Array
-Arrays are immutable = cannot be changed in memory HOWEVER .NET Framework providers helper methods to resize an array ... creates a new array and copies the old values into it.
-`Array.Resize(ref myArray, myArray.Length + 1);`
+Arrays are immutable = cannot be changed in memory HOWEVER .NET Framework providers helper methods to resize an array ... creates a new array and copies the old values into it. `Array.Resize(ref myArray, myArray.Length + 1);`
 
-Get the highest index, 0 = dimension we want to retrieve the upper boundary for Arrays.
-`int highestIndex = myArray.GetUpperBound(0);`
+Get the highest index, 0 = dimension we want to retrieve the upper boundary for Arrays. `int highestIndex = myArray.GetUpperBound(0);`
 
 Other helper methods
 * `myArray.Sum()`
@@ -195,19 +193,22 @@ Other helper methods
 
 
 ## Looping with the for Iteration Statement
-Snippet: for [tab] [tab]
-Then you can tab through the replaceable bits, hit enter to
-start writing code in the code block body.
+Snippet: `for [tab] [tab]` Then you can tab through the replaceable bits, hit enter to start writing code in the code block body.
+
+```css
 for (int i = 0; i < 10; i++)
 {
     // Your code here
 }
-i - Any variable name
-1st part - counter declaration, can be initialized to any number
-2nd part - condition, can be any expression that equates to a bool
-3rd part - increment i++ / decrement i--, can step more than 1 using +=,
-string[] names = new string[] { "Wolverine", "Cyclops", "Professor X",
-"Phoenix" };
+```
+
+* i - Any variable name
+* 1st part - counter declaration, can be initialized to any number
+* 2nd part - condition, can be any expression that equates to a bool
+* 3rd part - increment i++ / decrement i--, can step more than 1 using +=,
+
+```css
+string[] names = new string[] { "Wolverine", "Cyclops", "Professor X", "Phoenix" };
 for (int i = 0; i < names.Length; i++)
 {
     // Cna search for a specific value
@@ -218,12 +219,10 @@ for (int i = 0; i < names.Length; i++)
         break;
     }
 }
+```
 
 
-
-
-Looping with the while and do ... while Iteration Statements (CS-ASP_027)
-=========================================================================
+## Looping with the while and do ... while Iteration Statements
 Random randon = new Random();
 // random.Next(lowerBounds, upperBounds)
 random.Next(1, 100); // returns a value between 1 and 100
