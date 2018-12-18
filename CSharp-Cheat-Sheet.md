@@ -137,77 +137,64 @@ Get individual parts
 
 
 ## Formatting Strings
-Concenate Strings
-+ +=
+Concenate Strings 
+`+`, `+=`
+
 Format Strings
-String.Format("Hello {0}. You are from {1}", "Bob", "Chicago")
+`String.Format("Hello {0}. You are from {1}", "Bob", "Chicago")`
+
 Format Numbers
-String.Format("Reference Code: {0:000_000-0}", 1234567)
-123_456-7
-Formatting Dates
-http://is.gd/formattingdates
-String.Format("REference Date: {0:ddd - d, MM, yyyy}", someDate)
-Tue - 5, 07, 2014
-Formatting Currency
-http://is.gd/formattingcurrency
-String.Format("Total: {0:C}", totalAmount);
-$50,000.00
+`String.Format("Reference Code: {0:000_000-0}", 1234567)` // 123_456-7
+
+Formatting Dates (More: http://is.gd/formattingdates)
+`String.Format("REference Date: {0:ddd - d, MM, yyyy}", someDate)` // Tue - 5, 07, 2014
+
+Formatting Currency (More: http://is.gd/formattingcurrency)
+`String.Format("Total: {0:C}", totalAmount);` // $50,000.00
 
 
+## Single Dimensional Arrays
+* Indexes vs. Elements
+* Accessor vs. Stored Values
+* Indexes are zero based
 
-
-Single Dimensional Arrays (CS-ASP_021)
-======================================
-Indexes vs. Elements
-Accessor vs. Stored Values
-Indexes are zero based
 Declaring Arrays
-string[] myArray = new string[3];
+`string[] myArray = new string[3];`
+
 Declaring and Initializing Arrays
-string[] myArray = new string[3] { "Moe", "Larry", "Curly" };
+`string[] myArray = new string[3] { "Moe", "Larry", "Curly" };`
+
 Setting / Getting Values
-string myString = myArray[1]; // Retrieve the second element
-myArray[0] = myString; // Sets first element
+`string myString = myArray[1];` // Retrieve the second element
+`myArray[0] = myString;` // Sets first element
 
 
+## Multi-Dimensional Arrays
+Same as single dimensional ... just requires more indexes (in dimensions) to get to the element.
+
+* `double[,] myArray = new double[2,3];` // contains 6 elements
+* `int[,,] rubicsCube = new int[3,3,3]` // contains 27 elements
+* `rubicsCube[0,1,2] = 42;`
+* `myInteger = rubicsCube[0,1,2];`
 
 
-Multi-Dimensional Arrays (CS-ASP_022)
-=====================================
-Same as single dimensional ... just requires
-more indexes (in dimensions) to get to the element
-double[,] myArray = new double[2,3]; // contains 6 elements
-int[,,] rubicsCube = new int[3,3,3] // contains 27 elements
-rubicsCube[0,1,2] = 42;
-myInteger = rubicsCube[0,1,2];
+## Changing the Length of an Array
+Arrays are immutable = cannot be changed in memory HOWEVER .NET Framework providers helper methods to resize an array ... creates a new array and copies the old values into it.
+`Array.Resize(ref myArray, myArray.Length + 1);`
+
+Get the highest index, 0 = dimension we want to retrieve the upper boundary for Arrays.
+`int highestIndex = myArray.GetUpperBound(0);`
+
+Other helper methods
+* `myArray.Sum()`
+* `myArray.Min()`
+* `myArray.Max()`
+* `myArray.Average()`
+* `Array.Sort(myArray)`
+* `Array.Reverse(myArray)`
 
 
-
-
-Changing the Length of an Array (CS-ASP_023)
-============================================
-Arrays are immutable = cannot be changed in memory
-HOWEVER .NET Framework providers helper methods to
-resize an array ... creates a new array and copies
-the old values into it.
-Array.Resize(ref myArray, myArray.Length + 1);
-// Get the highest index:
-int highestIndex = myArray.GetUpperBound(0);
-// 0 = dimension we want to retrieve the
-// upper boundary for
-// Arrays have other helper methods
-myArray.Sum()
-myArray.Min()
-myArray.Max()
-myArray.Average()
-Array.Sort(myArray)
-Array.Reverse(myArray)
-
-
-
-
-Looping with the for Iteration Statement (CS-ASP_026)
-=====================================================
+## Looping with the for Iteration Statement
 Snippet: for [tab] [tab]
 Then you can tab through the replaceable bits, hit enter to
 start writing code in the code block body.
