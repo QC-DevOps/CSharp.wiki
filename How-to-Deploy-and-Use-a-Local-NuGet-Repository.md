@@ -76,3 +76,5 @@
 </PostBuildEventDependsOn>
 ```
 14. Save and reload the project.
+
+![](https://github.com/QC-DevOps/CSharp/blob/master/Wiki/Images/LocalNuget/LocalNuget-5.png)
