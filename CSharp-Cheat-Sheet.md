@@ -85,70 +85,59 @@ Shortcut for evaluating an expression and returning a result.
 `result = (a == b) ? "Equal" : "Not Equal";`
 
 
-Comparison and Logical Operator (CS-ASP_013)
-============================================
-Comparison Operators
-used for conditional statements
-==
-!=
-< >
-<= >=
-!someBooleanValue - means NOT is true
-Logical Operators
-used to combine multiple expressions / evaluation
-&& - AND
-|| - OR
-Combine with parenthesis ( ) for order of precendence
+## Comparison and Logical Operator
+Comparison Operators are used for conditional statements
+* `==`
+* `!=`
+* `< >`
+* `<= >=`
+* `!someBooleanValue` - means NOT is true
+
+Logical Operators are used to combine multiple expressions / evaluation
+* `&&` - AND
+* `||` - OR
+* Combine with parenthesis `( )` for order of precendence
 
 
-
-
-Working with Dates and Times (CS-ASP_014)
-=========================================
+## Working with Dates and Times
 Creating new DateTime objects
-DateTime myDateTime = DateTime.Now;
-DateTime myDateTime = DateTime.Parse("12/7/1969");
-Formatting ... many options:
-myDateTime.To_____()
+* `DateTime myDateTime = DateTime.Now;`
+* `DateTime myDateTime = DateTime.Parse("12/7/1969");`
+
+Formatting ... many options
+* `myDateTime.To_____()`
+
 Retrieving Parts:
-myDateTime.Year // int
-myDateTime.Hour // int
-myDateTime.DayOfWeek // "Monday"
-myDateTime.DayOfYear // int 175
+* `myDateTime.Year` // int
+* `myDateTime.Hour` // int
+* `myDateTime.DayOfWeek` // "Monday"
+* `myDateTime.DayOfYear` // int 175
+
 DateTime Math:
-myDateTime.AddHours(3)
-myDateTime.AddMinutes(-5)
+* `myDateTime.AddHours(3)`
+* `myDateTime.AddMinutes(-5)`
+
 "Chaining" = using multiple helper methods
-together with the dot . operator
-myDateTime.AddHours(3).AddMinutes(-5).ToString()
+* together with the dot `.` operator
+* `myDateTime.AddHours(3).AddMinutes(-5).ToString()`
 
 
+## Working with Spans of Time
+Create and initialize new TimeSpans // Days.Hours:Minutes:Seconds.Milliseconds
+* `TimeSpan myTimeSpan = TimeSpan.Parse("1.2:3:30.5");`
+* `DateTime myBirthday = DateTime.Parse("12/7/1969");`
+* `TimeSpan myAge = DateTime.Now.Subtract(myBirthday);`
+More: http://is.gd/timespan
 
-
-Working with Spans of Time (CS-ASP_015)
-=======================================
-Create and initialize new TimeSpans
-// Days.Hours:Minutes:Seconds.Milliseconds
-TimeSpan myTimeSpan = TimeSpan.Parse("1.2:3:30.5");
-DateTime myBirthday = DateTime.Parse("12/7/1969");
-TimeSpan myAge = DateTime.Now.Subtract(myBirthday);
-More info at http://is.gd/timespan
 Get individual parts
-myAge.Hours
-myAge.Seconds
-... or get TOTAL elapsed time
-as a double representing both
-the number of days / hours / etc.
-AND fractional values representing
-"left overs".
-myTimeSpan.TotalDays // double
-myTimeSpan.TotalHours // double
+* `myAge.Hours`
+* `myAge.Seconds`
+... or get TOTAL elapsed time as a double representing both the number of days hours / etc. AND fractional values representing "left overs".
+* `myTimeSpan.TotalDays` // double
+* `myTimeSpan.TotalHours` // double
 
 
-
-
-Formatting Strings (CS-ASP_019)
-===============================
+## Formatting Strings
 Concenate Strings
 + +=
 Format Strings
