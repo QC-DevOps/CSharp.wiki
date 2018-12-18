@@ -82,7 +82,7 @@ else { // catch all }
 
 ## Conditional Ternary Operator
 Shortcut for evaluating an expression and returning a result.
-`result = (a == b) ? "Equal" : "Not Equal";`
+* `result = (a == b) ? "Equal" : "Not Equal";`
 
 
 ## Comparison and Logical Operator
@@ -139,12 +139,16 @@ Get individual parts
 ## Formatting Strings
 Concenate Strings 
 * `+`, `+=`
+
 Format Strings 
 * `String.Format("Hello {0}. You are from {1}", "Bob", "Chicago")`
+
 Format Numbers 
 * `String.Format("Reference Code: {0:000_000-0}", 1234567)` // * 123_456-7
+
 Formatting Dates (More: http://is.gd/formattingdates) 
 * `String.Format* ("REference Date: {0:ddd - d, MM, yyyy}", someDate)` // Tue - 5, 07, 2014
+
 Formatting Currency (More: http://is.gd/formattingcurrency) 
 * `String.Format* ("Total: {0:C}", totalAmount);` // $50,000.00
 
