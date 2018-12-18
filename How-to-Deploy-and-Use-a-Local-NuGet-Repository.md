@@ -61,10 +61,10 @@
 ```css
 <Target Name="PostBuildMacros">
     <GetAssemblyIdentity AssemblyFiles="$(TargetPath)">
-        <Output TaskParameter="Assemblies" ItemName="Targets" />
+        <Output TaskParameter="Assemblies" ItemName="Targets"/>
     </GetAssemblyIdentity>
     <ItemGroup>
-        <VersionNumber Include="@(Targets->'%(Version)')" />
+        <VersionNumber Include="@(Targets->'%(Version)')"/>
     </ItemGroup>
 </Target>
 ```
