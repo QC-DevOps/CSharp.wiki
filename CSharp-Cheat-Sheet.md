@@ -273,12 +273,14 @@ int highestIndex = myArray.GetUpperBound(0);
 ```
 
 Other helper methods
-* `myArray.Sum()`
-* `myArray.Min()`
-* `myArray.Max()`
-* `myArray.Average()`
-* `Array.Sort(myArray)`
-* `Array.Reverse(myArray)`
+```cs
+myArray.Sum();
+myArray.Min();
+myArray.Max();
+myArray.Average();
+Array.Sort(myArray);
+Array.Reverse(myArray);
+```
 <br/>
 <br/>
 <br/>
