@@ -679,7 +679,7 @@ Whether you define it or not, there's a default constructor. You can override th
 * Locally scoped variables - camelCase
 * Private field - camelCase prefixed w/ underscore: _firstName
 
-Choose long, memorable, understandable names that convey meaning / intent.
+Choose long, memorable, understandable names that convey meaning / intent.  
 <br/>
 <br/>
 <br/>
