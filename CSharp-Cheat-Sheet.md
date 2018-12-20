@@ -996,6 +996,7 @@ In Entity Data Model diagram (edmx)
 
 ## Deploying the App to Microsoft Azure App Services Web Apps
 Solution Explorer > Right-click Project Name > Publish ...
+
 **MAKE SURE YOU DELETE THE PUBLISH SETTINGS BEFORE DISTRIBUTING YOUR SOURCE CODE TO OTHERS!!!**
 
 
