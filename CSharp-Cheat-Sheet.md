@@ -288,8 +288,9 @@ Array.Reverse(myArray);
 
 
 ## Looping with the for Iteration Statement
-Snippet: `for [tab] [tab]` Then you can tab through the replaceable bits, hit enter to start writing code in the code block body.
+ Then you can tab through the replaceable bits, hit enter to start writing code in the code block body.
 
+Code Snippet: `for [tab] [tab]`
 ```cs
 for (int i = 0; i < 10; i++)
 {
