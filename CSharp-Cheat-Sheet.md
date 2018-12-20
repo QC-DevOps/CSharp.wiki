@@ -1015,6 +1015,7 @@ LocalDb - Local dev-only version of SQL Server
 * Project > Add New Item ... > Installed > Data > SQL Server Database creates an .mdf file
 
 SQL Server Data Tools (SSDT) - Tools to create and manage SQL Server databases from Visual Studio.
+
 <br/>
 <br/>
 <br/>
