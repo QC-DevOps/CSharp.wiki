@@ -339,10 +339,10 @@ Class is a code block that defines a data type.
 An Object is an instance of a Class.
 
 Metaphors:
-Blueprint vs. Houses
-Recipe vs. Cupcakes
-Pattern vs. Bluejeans
-Cookie cutter vs. Cookes
+* Blueprint vs. Houses
+* Recipe vs. Cupcakes
+* Pattern vs. Bluejeans
+* Cookie cutter vs. Cookes
 
 Classes have members, like Properties and Methods.
 
@@ -356,7 +356,7 @@ can perform, usually on the object instance itself.
 
 You can create an instance of a class using the
 new keyword. Think: "factory". You can access the members 
-of an object by using the member access operator, the dot (.)
+of an object by using the member access operator, the dot (`.`)
 Conceptually, classes are delegated a responsibility
 in the system or represent some domain concept
 in the system. Classes are ultimately custom data types,
@@ -365,45 +365,55 @@ Therefore you can use them anywhere you use other
 data types (like as input parameters or return
 values from a method.)
 
+```csharp
 class Car { }
+```
 
 Auto Implemented Properties - simple properties
+```csharp
 prop [tab] [tab] [enter] [enter]
+```
+
 this keyword - Access a member ofthe current instance
 of the class.
-
+```csharp
 public void MyMethod()
 {
     this.Year = 1976;
 }
+```
 
 
+## Creating Class Files, Creating Cohesive Classes and Code Navigation
+* Prefer more classes w/ narrowly defined responsibilities
+* Prefer to put each class in its own file
+* Prefer high cohesion - similarity / signleness of purpose of the class members
 
-
-Creating Class Files, Creating Cohesive Classes and Code Navigation (CS-ASP_037)
-================================================================================
-Prefer more classes w/ narrowly defined responsibilities
-Prefer to put each class in its own file
-Prefer high cohesion - similarity / signleness of purpose of the class members
 To achieve high cohesion, a rule of thumb: try to make your classes fit on
 one "screen" of your IDE (no scrolling required)
 
 
-
-
-Understanding Object References and Object Lifetime (CS-ASP_038)
-================================================================
+## Understanding Object References and Object Lifetime
 An object reference variable holds a reference to an instantied object
 in the computer's memory.
+
+```csharp
 MyClass myObject;
+```
 
 The new keyword creates an instanceof the class and returns the addres of
 object in memory to the reference variable.
+
+```csharp
 myObject = new MyClass();
+```
 
 More than one object reference variable can hold an address to the object in
 memory.
+
+```csharp
 MyClass myOtherObjectReference = myObject;
+```
 
 Each time a new reference is added, the reference count increases by one.
 Each time an object reference variable goes out of scope or is set to null,
@@ -416,47 +426,53 @@ removed.
 See: "deterministic finalization".
 
 
-
-
-Understanding the .NET Framework and Compilation (CS-ASP_039)
-=============================================================
+## Understanding the .NET Framework and Compilation
 The .NET Framework consists of:
-- Runtime (Common Language Runtime, CLR) "protective bubble", manages
+* Runtime (Common Language Runtime, CLR) "protective bubble", manages
 memory, protects the user's machine, etc.
 
-- .NET Framework Class Library (FCL, Base Class Library, BCL) - thousands
+* .NET Framework Class Library (FCL, Base Class Library, BCL) - thousands
 of classes built by Microsoft for every imaginable purpose.
 
-- Compilers (C# compiler, VB compiler) - turns your human readable source
+* Compilers (C# compiler, VB compiler) - turns your human readable source
 code into Microsoft Intermediate Language (MSIL, IL) and packaged into a 
 .NET assembly (.exe - executable, or .dll - class library)
 
-- Many other tools and features Initial compilation to Intermediate Language,
+* Many other tools and features Initial compilation to Intermediate Language,
 then a second compilation JIT 
 
-- Just In Time compilation 
+* Just In Time compilation 
 
-- An optimized version of the assembly for the specific hardware and software. 
+* An optimized version of the assembly for the specific hardware and software. 
 Happens at first request on that computer.
 
 
-
-
-Understanding Namespaces and the using Directive (CS-ASP_040)
-===============================================================
+## Understanding Namespaces and the using Directive
 Namespaces disambiguate class names inside of class libraries or
 applications.
+
 You must reference class names by their full name:
+
+```csharp
 System.Text.Stringbuilder sb = new System.Text.StringBuilder();
+```
+
 ... or, you can employ a using directive at the top of the code file to
 instruct the compiler to look in those namespaces to find the class
 that is referenced.
+
+```csharp
 using System.Text;
+```
 . . .
+
+```csharp
 StringBuilder sb = new StringBuilder();
+```
 You must always do this if the code you're writing is outside of
 the namespace of the class you want to use, even if it's in the same
 project.
+
 Default namespace defined in Project Properties (right-clicking on
 Poject name in Solution Explorer, select Properties ...)
 
