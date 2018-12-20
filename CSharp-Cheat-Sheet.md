@@ -5,7 +5,7 @@
 * double => fractional value (defaults to 0.0)
 * bool => true or false (defaults to false)
 
-More: http://is.gd/data_types
+More: http://is.gd/data_types  
 <br/>
 <br/>
 <br/>
@@ -29,7 +29,7 @@ string myString = myInteger.ToString();
 ```cs
 int myInteger = int.Parse(myString);
 ```
-More: http://is.gd/datatype_conversion
+More: http://is.gd/datatype_conversion  
 <br/>
 <br/>
 <br/>
@@ -96,7 +96,7 @@ else if (a == d) { // some code }
 else { // catch all }
 ```
 * CheckBox Server Control = Checked prop is bool
-* RadioButton Server Control = GroupName property groups them together, check property is bool
+* RadioButton Server Control = GroupName property groups them together, check property is bool  
 <br/>
 <br/>
 <br/>
@@ -125,7 +125,7 @@ Comparison Operators are used for conditional statements
 Logical Operators are used to combine multiple expressions / evaluation
 * `&&` - AND
 * `||` - OR
-* Combine with parenthesis `( )` for order of precendence
+* Combine with parenthesis `( )` for order of precendence  
 <br/>
 <br/>
 <br/>
@@ -152,7 +152,7 @@ DateTime Math:
 
 "Chaining" = using multiple helper methods
 * together with the dot `.` operator
-* `myDateTime.AddHours(3).AddMinutes(-5).ToString()`
+* `myDateTime.AddHours(3).AddMinutes(-5).ToString()`  
 <br/>
 <br/>
 <br/>
@@ -170,7 +170,7 @@ Get individual parts
 * `myAge.Hours`
 * `myAge.Seconds` ... or get TOTAL elapsed time as a double representing both the number of days hours / etc. AND fractional values representing "left overs".
 * `myTimeSpan.TotalDays` // double
-* `myTimeSpan.TotalHours` // double
+* `myTimeSpan.TotalHours` // double  
 <br/>
 <br/>
 <br/>
@@ -191,7 +191,7 @@ Formatting Dates (More: http://is.gd/formattingdates)
 * `String.Format* ("REference Date: {0:ddd - d, MM, yyyy}", someDate)` // Tue - 5, 07, 2014
 
 Formatting Currency (More: http://is.gd/formattingcurrency) 
-* `String.Format* ("Total: {0:C}", totalAmount);` // $50,000.00
+* `String.Format* ("Total: {0:C}", totalAmount);` // $50,000.00  
 <br/>
 <br/>
 <br/>
@@ -210,8 +210,8 @@ Declaring and Initializing Arrays
 * `string[] myArray = new string[3] { "Moe", "Larry", "Curly" };`
 
 Setting / Getting Values
-* `string myString = myArray[1];` // Retrieve the second element
-* `myArray[0] = myString;` // Sets first element
+* `string myString = myArray[1]; // Retrieve the second element`
+* `myArray[0] = myString; // Sets first element`
 <br/>
 <br/>
 <br/>
@@ -220,11 +220,12 @@ Setting / Getting Values
 
 ## Multi-Dimensional Arrays
 Same as single dimensional ... just requires more indexes (in dimensions) to get to the element.
-
-* `double[,] myArray = new double[2,3];` // contains 6 elements
-* `int[,,] rubicsCube = new int[3,3,3]` // contains 27 elements
-* `rubicsCube[0,1,2] = 42;`
-* `myInteger = rubicsCube[0,1,2];`
+```cs
+double[,] myArray = new double[2,3]; // contains 6 elements
+int[,,] rubicsCube = new int[3,3,3] // contains 27 elements
+rubicsCube[0,1,2] = 42;
+myInteger = rubicsCube[0,1,2];
+```
 <br/>
 <br/>
 <br/>
