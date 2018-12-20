@@ -368,12 +368,16 @@ Optional parameters provide default values when you define the method. So, if yo
 private void myMethod(string myRequiredParam, int myOptionalParam = 1, int myOtherOptionalParam = 5);
 ```
 
-* Can be called ... `myMethod("Hello Required Param!");`
-* or ... `myMethod("Hello Required Param!", 100);`
-* or ... `myMethod("Hello Required Param!", 100, 500);`
+```cs
+myMethod("Hello Required Param!"); // Can be called ...
+myMethod("Hello Required Param!", 100); // or ...
+myMethod("Hello Required Param!", 100, 500); // or
+```
 
 You cannot skip an optional parameter
-* `myMethod("Hello Required Param!", , 500);` // ERROR
+```cs
+myMethod("Hello Required Param!", , 500); // ERROR
+```
 <br/>
 <br/>
 <br/>
