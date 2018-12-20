@@ -335,7 +335,7 @@ Allows you to specify a length for a string and a character to pad the string wi
 * `PadRight()` 
 * Example: `myString = someValue.PadLeft(10, '#');`
 
-**Important!** - Compares two strings regardless of the case, beacuse in C#, two strings with different cases are NOT equal.
+[!Important] - Compares two strings regardless of the case, beacuse in C#, two strings with different cases are NOT equal.
 * `ToUpper()`
 * `ToLower()`
 
