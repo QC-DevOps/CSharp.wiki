@@ -10,6 +10,8 @@ More: http://is.gd/data_types
 <br/>
 <br/>
 <br/>
+
+
 ## Data Type Conversion
 Implicit conversions - smaller type to larger type without data loss, "upcasting"
 
@@ -28,6 +30,10 @@ string myString = myInteger.ToString();
 int myInteger = int.Parse(myString);
 ```
 More: http://is.gd/datatype_conversion
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Arithmetic Operators
@@ -49,6 +55,10 @@ checked
     // that could potentially overflow
 }
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## C# Syntax
@@ -87,6 +97,10 @@ else { // catch all }
 ```
 * CheckBox Server Control = Checked prop is bool
 * RadioButton Server Control = GroupName property groups them together, check property is bool
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Conditional Ternary Operator
@@ -94,6 +108,10 @@ Shortcut for evaluating an expression and returning a result.
 ```cs
 result = (a == b) ? "Equal" : "Not Equal";
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Comparison and Logical Operator
@@ -108,6 +126,10 @@ Logical Operators are used to combine multiple expressions / evaluation
 * `&&` - AND
 * `||` - OR
 * Combine with parenthesis `( )` for order of precendence
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Working with Dates and Times
@@ -131,6 +153,10 @@ DateTime Math:
 "Chaining" = using multiple helper methods
 * together with the dot `.` operator
 * `myDateTime.AddHours(3).AddMinutes(-5).ToString()`
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Working with Spans of Time
@@ -145,6 +171,10 @@ Get individual parts
 * `myAge.Seconds` ... or get TOTAL elapsed time as a double representing both the number of days hours / etc. AND fractional values representing "left overs".
 * `myTimeSpan.TotalDays` // double
 * `myTimeSpan.TotalHours` // double
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Formatting Strings
@@ -162,6 +192,10 @@ Formatting Dates (More: http://is.gd/formattingdates)
 
 Formatting Currency (More: http://is.gd/formattingcurrency) 
 * `String.Format* ("Total: {0:C}", totalAmount);` // $50,000.00
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Single Dimensional Arrays
@@ -178,6 +212,10 @@ Declaring and Initializing Arrays
 Setting / Getting Values
 * `string myString = myArray[1];` // Retrieve the second element
 * `myArray[0] = myString;` // Sets first element
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Multi-Dimensional Arrays
@@ -187,6 +225,10 @@ Same as single dimensional ... just requires more indexes (in dimensions) to get
 * `int[,,] rubicsCube = new int[3,3,3]` // contains 27 elements
 * `rubicsCube[0,1,2] = 42;`
 * `myInteger = rubicsCube[0,1,2];`
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Changing the Length of an Array
@@ -207,6 +249,10 @@ Other helper methods
 * `myArray.Average()`
 * `Array.Sort(myArray)`
 * `Array.Reverse(myArray)`
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Looping with the for Iteration Statement
@@ -237,6 +283,10 @@ for (int i = 0; i < names.Length; i++)
     }
 }
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Looping with the while and do ... while Iteration Statements
@@ -263,11 +313,19 @@ do {
     // someExpression is true or false
 } while (someExpression)
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Creating Overloaded Methods
 * Different METHOD SIGNATURE, but same basic function.
 * METHOD SIGNATURE ... the number and type of parameters Can have different return types.
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Creating Optional Parameters
@@ -283,6 +341,10 @@ private void myMethod(string myRequiredParam, int myOptionalParam = 1, int myOth
 
 You cannot skip an optional parameter
 * `myMethod("Hello Required Param!", , 500);` // ERROR
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Passing Named Arguments Into Input Parameters
@@ -293,6 +355,10 @@ myMethod(myOtherOptionalParam: 500, myRequiredParam: "Hello Required PAram", myO
 ```
 
 You still have to pass in REQUIRED parameters.
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Creating Methods with Output Parameters
@@ -303,6 +369,10 @@ private bool myMethod(string myRequiredParam, out int myOptionalParam) { }
 int myValue = 0;
 if (myMethod("Some required text", out myValue)) return "Hello World!";
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Manipulating Strings
@@ -351,6 +421,10 @@ Take a string and split it into many strings and store them in a string array.
 
 Concatenating strings
 * StringBuilder - memory efficient way of concatenating strings.
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Introduction to Classes and Objects
@@ -401,6 +475,10 @@ public void MyMethod()
     this.Year = 1976;
 }
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Creating Class Files, Creating Cohesive Classes and Code Navigation
@@ -410,6 +488,10 @@ public void MyMethod()
 
 To achieve high cohesion, a rule of thumb: try to make your classes fit on
 one "screen" of your IDE (no scrolling required)
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Understanding Object References and Object Lifetime
@@ -443,6 +525,10 @@ the finalization process and even handle events just before the object is
 removed.
 
 See: "deterministic finalization".
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Understanding the .NET Framework and Compilation
@@ -464,6 +550,10 @@ then a second compilation JIT
 
 * An optimized version of the assembly for the specific hardware and software. 
 Happens at first request on that computer.
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Understanding Namespaces and the using Directive
@@ -494,8 +584,10 @@ project.
 
 Default namespace defined in Project Properties (right-clicking on
 Poject name in Solution Explorer, select Properties ...)
-
-
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Creating Class Libraries and Adding Reference to Assemblies
@@ -503,6 +595,10 @@ Class Library project - creates a .dll that can be referenced in other projects.
 
 Add a Reference - the FCL is split into tiny pieces, and you must reference the assemblies that contain the parts of the library you want to use. Right-click project's References node in Solution Explorer, select Add
 Reference
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Accessibility Modifiers, Fields and Properties
@@ -521,7 +617,7 @@ Private fields have two purposes:
 1. Reference to object or variable that used for internal implementation of class
 1. Hold the state of an object, backing field for public property
 
-`propfull [tab] [tab]`
+Code Snippit: `propfull [tab] [tab]`
 
 ```cs
 private int myField;
@@ -541,7 +637,7 @@ public int MyProperty
 Full property definition and private fields to control
 access to private fields / state of the object.
 
-`propg [tab] [tab]`
+Code Snippit: `propg [tab] [tab]`
 
 ```cs
 public int MyProperty { get; private set; }
@@ -550,6 +646,10 @@ public int MyProperty { get; private set; }
 Restricts setting of property to just the class' internal implementation
 
 More: http://v.gd/access
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Creating Constructor Methods
@@ -564,6 +664,10 @@ public class Foo
 }
 ```
 Whether you define it or not, there's a default constructor. You can override the default (no input parameters) or overload the constructor to allow the user to set the new instance to a valid state.
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Naming Conventions for Identifiers
@@ -576,6 +680,10 @@ Whether you define it or not, there's a default constructor. You can override th
 * Private field - camelCase prefixed w/ underscore: _firstName
 
 Choose long, memorable, understandable names that convey meaning / intent.
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Static versus Instance Members
@@ -585,8 +693,10 @@ Instance member - must create an instance w/ new keyword to call methods and pro
 Classes can be decaoted w/ static keyword ... all members must be static, can't create a new instance of that class, `System.Math`
 
 More: http://v.gd/static
-
-
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Working with the List Collection
@@ -616,6 +726,10 @@ cars.Add(car3);
 int numberOfCars = cars.Count;
 Car myCar = cars.ElementAt(1); // Return 2nd car in the collection
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Object Initializers
@@ -629,7 +743,10 @@ Car car1 = new Car() { Make = "BMW", Model = "528i", Year = 2010, Color =
 cars.Add(new Car() { Make = "BMW", Model = "528i", Year = 2010, Color =
 "Black" });
 ```
-
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Collection Initializers
@@ -644,6 +761,10 @@ List<Car> cars = new List<Car>()
     new Car{Make="Ford", Model="Escape", Color="White", Year=2010},
 };
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Working with the Dictionary<Tkey, TValue> Collection
@@ -677,6 +798,10 @@ if (cars.Remove("V345"))
     result += "Successfully removed car.";
 }
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Looping with the foreach Iteration Statement
@@ -689,6 +814,10 @@ foreach (Car car in cars)
     result += car.Make;
 }
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Implicitly Typed Local Variables with the var Keyword
@@ -712,6 +841,10 @@ Rules:
 1. Must initialize the variable.
 1. Variable is permanently set to the implicit data type.
 1. Can't be used for a PUBLIC property / variable
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Creating GUIDs
@@ -719,6 +852,11 @@ Globally Unique Identifier
 ```cs
 System.Guid newGuid = System.Guid.NewGuid();
 ```
+<br/>
+<br/>
+<br/>
+<br/>
+
 
 ## Working with Enumerations
 A data type accepting only enumerated values that you define. Strongly typed, ridding you app of "magic strings".
@@ -738,6 +876,10 @@ if (Enum.TryParse("Doctor", out occupation))
     ...
 }
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Creating Constants with the const Keyword
@@ -747,6 +889,10 @@ Define const at local or field.
 ```cs
 const double valueOfPi = 3.14;
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Understanding the switch Statement
@@ -766,6 +912,10 @@ swtich (whatIDo)
     break;
 }
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## First Pass at the Separation of Concerns Principle
@@ -781,6 +931,10 @@ MyApplication (Solution name)
 - MyApplication.Presentation (.Web, etc. presentation project)
 - MyApplication.Domain (domain / business rules project)
 - MyApplication.Persistence (.Data, .DB persistence project)
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Understanding Exception Handling
@@ -806,6 +960,10 @@ finally
     // optional ... clean up
 }
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Understanding Global Exception Handling
@@ -834,6 +992,10 @@ void Application_Error(object sender, EventArgs e)
     Server.ClearError();
 }
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Understanding Custom Exceptions
@@ -842,6 +1004,10 @@ Inherit from Exception like so:
 public class MyCustomException : Exception
 { ... }
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Creating a Database in Visual Studio 2013
@@ -849,8 +1015,10 @@ LocalDb - Local dev-only version of SQL Server
 * Project > Add New Item ... > Installed > Data > SQL Server Database creates an .mdf file
 
 SQL Server Data Tools (SSDT) - Tools to create and manage SQL Server databases from Visual Studio.
-
-
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Creating an Entity Model in Visual Studio 2013
@@ -863,6 +1031,10 @@ DbSet == Collection of all entities in the DbContext
 ACMEEntities db = new ACMEEntities();
 var dbCustomers = db.Customers;
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Displaying the DbSet Result in an ASP.NET GridView
@@ -873,6 +1045,10 @@ Must call `ToList()` on a DbSet to bind to a databound control.
 gridControl.DataSource = dbCustomers.ToList();
 gridControl.DataBind();
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Implementing a Button Command in a GridView
@@ -895,10 +1071,18 @@ protected void GridView1_RowCommand(object sender, GridViewCommandEventArgs e)
     var someValue= row.Cells[1].Text;
 }
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Using a Tools-Centric Approach to Building a Database Application
 Tools-Centric approach / workflow = Use Visual Sudio's designers, tools, etc. to build applications w/ minimal code. Great for small, departmental apps with very little business logic,change is not anticipated and there's a tight timeframe.
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Using a Maintenance-Centric Approach to Building a Database Application
@@ -909,6 +1093,10 @@ another to avoid a leaky abstraction.
 
 Ex. I don't want Entity Framework leaking out of persistence because other 
 layers would be dependent on it!
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Creating a New Instance of an Entity and Persisting to the Database
@@ -923,6 +1111,10 @@ var dbCustomers = db.Customers.OrderBy(p => p.Name).ToList();
 .Where(p => p.Name == "Bob").ToList();
 Lambda Expression - "mini methods"
 ```
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Package Management with NuGet
@@ -935,6 +1127,10 @@ Tools > NuGet Package Manager > Manage NuGet Packages for Solution ... > Manage 
 * Update-Package elmah
 
 `packages.config` file keeps track of packages, dependencies and versions.
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## NuGet No-Commit Workflow
@@ -943,6 +1139,10 @@ Solution Explorer > Right-click Solution > Enable NuGet Package Restore
 * Adds a .nuget folder in the project.
 
 Or, go to the Manage NuGet Packages dialog and click the Restore button at the top (yellow area).
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Introduction to the Twitter Bootstrap CSS Framework
@@ -964,6 +1164,10 @@ Complete Reference:
 ```
 
 More: http://getbootstrap.com/css/
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Mapping Enum Types to Entity Properties in the Entity Framework Designer
@@ -994,12 +1198,20 @@ In Entity Data Model diagram (edmx)
 - In the Add Enum Type dialog, either:
     - Select Reference external type, enter namespace + type, or...
     - Enter Enum Type Name, enter Members and optional Values
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Deploying the App to Microsoft Azure App Services Web Apps
 Solution Explorer > Right-click Project Name > Publish ...
 
 **MAKE SURE YOU DELETE THE PUBLISH SETTINGS BEFORE DISTRIBUTING YOUR SOURCE CODE TO OTHERS!!!**
+<br/>
+<br/>
+<br/>
+<br/>
 
 
 ## Source
