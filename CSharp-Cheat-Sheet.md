@@ -1080,6 +1080,7 @@ protected void GridView1_RowCommand(object sender, GridViewCommandEventArgs e)
 
 ## Using a Tools-Centric Approach to Building a Database Application
 Tools-Centric approach / workflow = Use Visual Sudio's designers, tools, etc. to build applications w/ minimal code. Great for small, departmental apps with very little business logic,change is not anticipated and there's a tight timeframe.
+
 <br/>
 <br/>
 <br/>
@@ -1094,6 +1095,7 @@ another to avoid a leaky abstraction.
 
 Ex. I don't want Entity Framework leaking out of persistence because other 
 layers would be dependent on it!
+
 <br/>
 <br/>
 <br/>
@@ -1128,6 +1130,7 @@ Tools > NuGet Package Manager > Manage NuGet Packages for Solution ... > Manage 
 * Update-Package elmah
 
 `packages.config` file keeps track of packages, dependencies and versions.
+
 <br/>
 <br/>
 <br/>
@@ -1140,6 +1143,7 @@ Solution Explorer > Right-click Solution > Enable NuGet Package Restore
 * Adds a .nuget folder in the project.
 
 Or, go to the Manage NuGet Packages dialog and click the Restore button at the top (yellow area).
+
 <br/>
 <br/>
 <br/>
@@ -1165,6 +1169,7 @@ Complete Reference:
 ```
 
 More: http://getbootstrap.com/css/
+
 <br/>
 <br/>
 <br/>
