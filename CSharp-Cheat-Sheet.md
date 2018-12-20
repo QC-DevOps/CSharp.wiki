@@ -998,5 +998,6 @@ In Entity Data Model diagram (edmx)
 Solution Explorer > Right-click Project Name > Publish ...
 **MAKE SURE YOU DELETE THE PUBLISH SETTINGS BEFORE DISTRIBUTING YOUR SOURCE CODE TO OTHERS!!!**
 
-From:
+
+## Source
 https://courses.devu.com/courses/take/cs-fundamentals-via-asp-net-web-applications/texts/406531-cs-asp-cheatsheet
