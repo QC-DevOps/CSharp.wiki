@@ -499,13 +499,9 @@ values from a method.)
 class Car { }
 ```
 
-Auto Implemented Properties - simple properties
-```cs
-prop [tab] [tab] [enter] [enter]
-```
+Code Snippet: `prop [tab] [tab] [enter] [enter]`
 
-this keyword - Access a member ofthe current instance
-of the class.
+`this` keyword - Access a member ofthe current instance of the class.
 ```cs
 public void MyMethod()
 {
