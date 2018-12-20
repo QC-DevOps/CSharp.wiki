@@ -134,25 +134,34 @@ Logical Operators are used to combine multiple expressions / evaluation
 
 ## Working with Dates and Times
 Creating new DateTime objects
-* `DateTime myDateTime = DateTime.Now;`
-* `DateTime myDateTime = DateTime.Parse("12/7/1969");`
+```cs
+DateTime myDateTime = DateTime.Now;
+DateTime myDateTime = DateTime.Parse("12/7/1969");
+```
 
 Formatting ... many options
-* `myDateTime.To_____()`
+```cs
+myDateTime.To_____()
+```
 
 Retrieving Parts:
-* `myDateTime.Year` // int
-* `myDateTime.Hour` // int
-* `myDateTime.DayOfWeek` // "Monday"
-* `myDateTime.DayOfYear` // int 175
+```cs
+myDateTime.Year // int
+myDateTime.Hour // int
+myDateTime.DayOfWeek // "Monday"
+myDateTime.DayOfYear // int 175
+```
 
 DateTime Math:
-* `myDateTime.AddHours(3)`
-* `myDateTime.AddMinutes(-5)`
+```cs
+myDateTime.AddHours(3)
+myDateTime.AddMinutes(-5)
+```
 
-"Chaining" = using multiple helper methods
-* together with the dot `.` operator
-* `myDateTime.AddHours(3).AddMinutes(-5).ToString()`  
+"Chaining" = using multiple helper methods together with the dot `.` operator
+```cs
+myDateTime.AddHours(3).AddMinutes(-5).ToString()
+```
 <br/>
 <br/>
 <br/>
