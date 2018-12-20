@@ -335,10 +335,9 @@ Allows you to specify a length for a string and a character to pad the string wi
 * `PadRight()` 
 * Example: `myString = someValue.PadLeft(10, '#');`
 
->[!IMPORTANT]
->Compares two strings regardless of the case, beacuse in C#, two strings with different cases are NOT equal.
->* `ToUpper()`
->* `ToLower()`
+Compares two strings regardless of the case, beacuse in C#, two strings with different cases are NOT equal.
+* `ToUpper()`
+* `ToLower()`
 
 Replace every occurance of one string with some other string.
 * `Replace()`
@@ -551,10 +550,9 @@ Restricts setting of property to just the class' internal implementation
 More: http://v.gd/access
 
 
-Creating Constructor Methods (CS-ASP_043)
-=========================================
-Constructors are called at the moment of instantiation.
-Used to put the new instance of the class into a valid state.
+## Creating Constructor Methods
+Constructors are called at the moment of instantiation, used to put the new instance of the class into a valid state.
+```cs
 public class Foo
 {
     public Foo()
@@ -562,76 +560,65 @@ public class Foo
     ...
     }
 }
-Whether you define it or not, there's a default constructor.
-You can override the default (no input parameters) or
-overload the constructor to allow the user to set the new
-instance to a valid state.
+```
+Whether you define it or not, there's a default constructor. You can override the default (no input parameters) or overload the constructor to allow the user to set the new instance to a valid state.
 
 
+## Naming Conventions for Identifiers
+* PascalCase - public
+* camelCase - private, protected
+
+* Public classes, methods and properties - PascalCase
+* Private helper methods, input parameters - camelCase
+* Locally scoped variables - camelCase
+* Private field - camelCase prefixed w/ underscore: _firstName
+
+Choose long, memorable, understandable names that convey meaning / intent.
 
 
-Naming Conventions for Identifiers (CS-ASP_044)
-===============================================
-PascalCase - public
-camelCase - private, protected
-Public classes, methods and properties - PascalCase
-Private helper methods, input parameters - camelCase
-Locally scoped variables - camelCase
-Private field - camelCase prefixed w/ underscore: _firstName
-Choose long, memorable, understandable names
-that convey meaning / intent.
-
-
-
-
-Static versus Instance Members (CS-ASP_045)
-===========================================
+## Static versus Instance Members
 Static members - no instance of the class required to call method
-Instance member - must create an instance w/ new keyword to call
-methods and properties can mix both in the same class, but can't 
-reference instance members from inside of static members.
+Instance member - must create an instance w/ new keyword to call methods and properties can mix both in the same class, but can't reference instance members from inside of static members.
 
-Classes can be decaoted w/ static keyword ... all members
-must be static, can't create a new instance of that class,
-System.Math
-http://v.gd/static
+Classes can be decaoted w/ static keyword ... all members must be static, can't create a new instance of that class, `System.Math`
+
+More: http://v.gd/static
 
 
 
 
-Working with the List Collection (CS-ASP_046)
-=============================================
-Use Generic Collections to work with items in a strongly typed fashion.
-Better than arrays:
-Know the type of the item for a certainty, no casting / converting
-Better performance inserting / removing / updating
-Collections provide more flexible options to access items in the collection.
-Allows for LINQ extension methods
-Many different collections - specialties
-"Generic Collections"
-List<T>
-Dictionary<TKey, TValue>
+## Working with the List Collection
+* Use Generic Collections to work with items in a strongly typed fashion.
+* Better than arrays.
+* Know the type of the item for a certainty, no casting / converting
+* Better performance inserting / removing / updating
+* Collections provide more flexible options to access items in the collection.
+* Allows for LINQ extension methods
+* Many different collections - specialties
+
+**Generic Collections**
+* List<T>
+* Dictionary<TKey, TValue>
 T => data type you need
-"You make a generic specific by providing a data type."
-List<string> - only store strings (strong typed)
-List<Car> - only store Cars in that collection
-// Assume I have three objects: car1, car2, car3
+
+You make a generic specific by providing a data type
+* `List<string>` - only store strings (strong typed)
+* `List<Car>` - only store Cars in that collection
+
+Assume I have three objects: car1, car2, car3
+```cs
 List<Car> cars = new List<Car>();
 cars.Add(car1);
 cars.Add(car2);
 cars.Add(car3);
 int numberOfCars = cars.Count;
 Car myCar = cars.ElementAt(1); // Return 2nd car in the collection
-// Terminology: You access a MEMBER of a collection
-// LINQ queries
+```
 
 
-
-
-Object Initializers (CS-ASP_047)
-===============================
+## Object Initializers
 Concise way to initialize a new object (or collection) with values.
-
+```cs
 // Didn't talk about this form:
 Car car1 = new Car() { Make = "BMW", Model = "528i", Year = 2010, Color =
 "Black" };
@@ -639,34 +626,32 @@ Car car1 = new Car() { Make = "BMW", Model = "528i", Year = 2010, Color =
 // No local variable name for the new Car instance needed!
 cars.Add(new Car() { Make = "BMW", Model = "528i", Year = 2010, Color =
 "Black" });
+```
 
 
 
-
-Collection Initializers (CS-ASP_048)
-====================================
+## Collection Initializers
 Shortcut to create new instance of a generic collection AND initialize it by
 IMMEDIATELY adding new instances of a given type.
 
+```cs
 List<Car> cars = new List<Car>() 
 {
     new Car{Make="BMW", Model="528i", Color="Black", Year=2010},
     new Car{Make="BMW", Model="745i", Color="Black", Year=2005},
     new Car{Make="Ford", Model="Escape", Color="White", Year=2010},
 };
+```
 
 
-
-
-Working with the Dictionary<Tkey, TValue> Collection (CS-ASP_049)
-=================================================================
+## Working with the Dictionary<Tkey, TValue> Collection
 Dictionary allows you to use a key to access a member of the collection.
-Think: Webster's dictionary ... the word (key), then the definition
-(instance of a given type)
-Key is anything meaningful in YOUR system.
-Key must be unique.
-TKey => type of the key
-TValue => type of the value
+Think: Webster's dictionary ... the word (key), then the definition (instance of a given type)
+* Key is anything meaningful in YOUR system.
+* Key must be unique.
+* TKey => type of the key
+* TValue => type of the value
+```cs
 Dictionary<string, Car> cars = new Dictionary<string, Car>();
 cars.Add("V123", new Car{Make="BMW", Model="528i", Color="Black",
 Year=2010});
@@ -689,31 +674,25 @@ if (cars.Remove("V345"))
 {
     result += "Successfully removed car.";
 }
+```
 
 
-
-
-Looping with the foreach Iteration Statement (CS-ASP_050)
-=========================================================
+## Looping with the foreach Iteration Statement
 More elegant way of iterating through collections.
-Code snippet: foreach [tab] [tab]
 
+Code snippet: `foreach [tab] [tab]`
+```cs
 foreach (Car car in cars) 
 {
     result += car.Make;
 }
+```
 
 
-
-
-Implicitly Typed Local Variables with the var Keyword (CS-ASP_051)
-==================================================================
+## Implicitly Typed Local Variables with the var Keyword
 (Applies to locally scoped variable declaractions)
-Compiler is smart enough to figure out the data type when you 
-initialize the variable becomes increasingly important because 
-sometimes it's difficult to know what the data type is supposed 
-to be. (LINQ)
-
+Compiler is smart enough to figure out the data type when you initialize the variable becomes increasingly important because sometimes it's difficult to know what the data type is supposed to be.
+```cs
 int hitPoints = 0;
 ... is the equivalent of ...
 var hitPoints = 0;
@@ -726,28 +705,22 @@ var cars = new List<Car>()
 {
     ...
 }
-
+```
 Rules:
 1. Must initialize the variable.
-2. Variable is permanently set to the implicit data type.
-3. Can't be used for a PUBLIC property / variable
+1. Variable is permanently set to the implicit data type.
+1. Can't be used for a PUBLIC property / variable
 
 
-
-
-Creating GUIDs (CS-ASP_052)
-===========================
+## Creating GUIDs
 Globally Unique Identifier
+```cs
 System.Guid newGuid = System.Guid.NewGuid();
+```
 
-
-
-
-Working with Enumerations (CS-ASP_053)
-======================================
-A data type accepting only enumerated values that you define.
-Strongly typed, ridding you app of "magic strings".
-
+## Working with Enumerations
+A data type accepting only enumerated values that you define. Strongly typed, ridding you app of "magic strings".
+```cs
 public enum Occupation 
 {
     Doctor,
@@ -762,26 +735,21 @@ if (Enum.TryParse("Doctor", out occupation))
 {
     ...
 }
+```
 
 
+## Creating Constants with the const Keyword
+Remove magic values (strings, integers, etc.) using permanent, immutable identifiers. Only use for things that NEVER change - not for product prices, etc.
 
-
-Creating Constants with the const Keyword (CS-ASP_053b)
-=======================================================
-Remove magic values (strings, integers, etc.) using
-permanent, immutable identifiers.
-Only use for things that NEVER change - not for product prices, etc.
 Define const at local or field.
+```cs
 const double valueOfPi = 3.14;
+```
 
 
-
-
-Understanding the switch Statement (CS-ASP_054)
-===============================================
-Think: train switch ... logic based on evaluation
-of a variable or property value.
-
+## Understanding the switch Statement
+Think: train switch ... logic based on evaluation of a variable or property value.
+```cs
 swtich (whatIDo) 
 {
     case Occupation.Doctor
@@ -795,34 +763,30 @@ swtich (whatIDo)
     ...
     break;
 }
+```
 
 
-
-
-First Pass at the Separation of Concerns Principle (CS-ASP_055)
-===============================================================
+## First Pass at the Separation of Concerns Principle
 Separate concerns to mitigate the impact of change on a software system.
 Common "concerns":
 - Presentation logic
 - Business / Domain logic
 - Persistence logic
 Recommendation: Separate concerns into projects within a given solution.
+
 Naming Convention:
 MyApplication (Solution name)
--- MyApplication.Presentation (.Web, etc. presentation project)
--- MyApplication.Domain (domain / business rules project)
--- MyApplication.Persistence (.Data, .DB persistence project)
+- MyApplication.Presentation (.Web, etc. presentation project)
+- MyApplication.Domain (domain / business rules project)
+- MyApplication.Persistence (.Data, .DB persistence project)
 
 
-
-
-Understanding Exception Handling (CS-ASP_056)
-=============================================
+## Understanding Exception Handling
 Wrap try ... catch around code:
 - That you are calling into, that you didn't write
 - Code that accesses external resources
 - Code that accepts input from outher sources
-
+```cs
 try { }
 catch (SpecificException ex) 
 {
@@ -839,20 +803,15 @@ finally
 {
     // optional ... clean up
 }
+```
 
 
-
-
-Understanding Global Exception Handling (CS-ASP_057)
-====================================================
-Unhandled exception bubble up until they are exposed to the
-end user (aka "yellow screen of death")
-Best place to handle exceptions is the nearest locale
-to the exception itself. However, you CAN handling globally.
+## Understanding Global Exception Handling
+Unhandled exception bubble up until they are exposed to theend user (aka "yellow screen of death"). Best place to handle exceptions is the nearest locale to the exception itself. However, you CAN handling globally.
 
 In global.asax
 Add:
-
+```cs
 void Application_Error(object sender, EventArgs e)
 {
     // What just happened?
@@ -872,63 +831,55 @@ void Application_Error(object sender, EventArgs e)
     // exception page.
     Server.ClearError();
 }
+```
 
 
-
-
-Understanding Custom Exceptions (CS-ASP_058)
-============================================
+## Understanding Custom Exceptions
 Inherit from Exception like so:
+```cs
 public class MyCustomException : Exception
 { ... }
+```
 
 
-
-
-Creating a Database in Visual Studio 2013 (CS-ASP_059)
-======================================================
+## Creating a Database in Visual Studio 2013
 LocalDb - Local dev-only version of SQL Server
-Project > Add New Item ... > Installed > Data > SQL Server Database
-Creates an .mdf file
-SQL Server Data Tools (SSDT) - Tools to create and manage SQL Server
-databases from Visual Studio.
+* Project > Add New Item ... > Installed > Data > SQL Server Database creates an .mdf file
+
+SQL Server Data Tools (SSDT) - Tools to create and manage SQL Server databases from Visual Studio.
 
 
 
 
-Creating an Entity Model in Visual Studio 2013 (CS-ASP_060)
-===========================================================
-Entity Data Model - Object-Relational Mapper to treat database tables w/
-columns as classes w/ properties
-Project > Add New Item ... > Installed > Data > ADO.NET Entity Data Model >
-Entity Data Model Wizard > EF Designer from Database > Connection > Database
+## Creating an Entity Model in Visual Studio 2013
+Entity Data Model - Object-Relational Mapper to treat database tables w/ columns as classes w/ properties
+* Project > Add New Item ... > Installed > Data > ADO.NET Entity Data Model > Entity Data Model Wizard > EF Designer from Database > Connection > Database
 
 Objects DbContext == Handle to the entity model > database
 DbSet == Collection of all entities in the DbContext
+```cs
 ACMEEntities db = new ACMEEntities();
 var dbCustomers = db.Customers;
+```
 
 
+## Displaying the DbSet Result in an ASP.NET GridView
+GridView Server Control - Databinds to enumerable collections of objects and renders in a tabular format
 
-
-Displaying the DbSet Result in an ASP.NET GridView (CS-ASP_061)
-===============================================================
-GridView Server Control - Databinds to enumerable collections of objects and
-renders in a tabular format
-Must call ToList() on a DbSet to bind to a databound control.
+Must call `ToList()` on a DbSet to bind to a databound control.
+```cs
 gridControl.DataSource = dbCustomers.ToList();
 gridControl.DataBind();
+```
 
 
-
-
-Implementing a Button Command in a GridView (CS-ASP_062)
-=========================================================
+## Implementing a Button Command in a GridView
 Click Chevron => GridView Tasks > Edit Columns...
-BoundField - Databind to a object property
-ButtonField - Hyperlink button
+* BoundField - Databind to a object property
+* ButtonField - Hyperlink button
 
 Handle button click in the GridView_RowCommand event handler.
+```cs
 protected void GridView1_RowCommand(object sender, GridViewCommandEventArgs e)
 {
     // Retrieve the ROW CLICKED in the grid
@@ -941,39 +892,25 @@ protected void GridView1_RowCommand(object sender, GridViewCommandEventArgs e)
     // Also ... 0 based!
     var someValue= row.Cells[1].Text;
 }
+```
 
 
+## Using a Tools-Centric Approach to Building a Database Application
+Tools-Centric approach / workflow = Use Visual Sudio's designers, tools, etc. to build applications w/ minimal code. Great for small, departmental apps with very little business logic,change is not anticipated and there's a tight timeframe.
 
 
-Using a Tools-Centric Approach to Building a Database Application (CS-ASP_063)
-===============================================================================
-Tools-Centric approach / workflow = Use Visual Sudio's designers, tools,
-etc. to build applications w/ minimal code.
-Great for small, departmental apps with very little business logic, change
-is not anticipated and there's a tight timeframe.
-
-
-
-
-Using a Maintenance-Centric Approach to Building a Database Application (CS-ASP_064)
-====================================================================================
-Maintenance-Centric approach / workflow = Anticipate change, mitigate it's
-negative effects on software by separating concerns, applying unit testing,
-etc. Great for larger, enterprise scale apps with many business rules, where
-change is anticipated because it is crucial to the operation of the business
-and there's a longer development timeframe. 
+## Using a Maintenance-Centric Approach to Building a Database Application
+Maintenance-Centric approach / workflow = Anticipate change, mitigate it's negative effects on software by separating concerns, applying unit testing, etc. Great for larger, enterprise scale apps with many business rules, where change is anticipated because it is crucial to the peration of the business and there's a longer development timeframe. 
 
 DTO - Data Transfer Object -- model used for transfering from one layer to 
 another to avoid a leaky abstraction.
 
-Ex., I don't want Entity Framework leaking out of persistence because other 
+Ex. I don't want Entity Framework leaking out of persistence because other 
 layers would be dependent on it!
 
 
-
-
-Creating a New Instance of an Entity and Persisting to the Database (CS-ASP_065)
-================================================================================
+## Creating a New Instance of an Entity and Persisting to the Database
+```cs
 var customer = new Customer();
 // Populate properties of customer
 dbCustomers.Add(customer);
@@ -983,69 +920,62 @@ ACMEEntities db = new ACMEEntities();
 var dbCustomers = db.Customers.OrderBy(p => p.Name).ToList();
 .Where(p => p.Name == "Bob").ToList();
 Lambda Expression - "mini methods"
+```
 
 
+## Package Management with NuGet
+Package Manager - installs files, folders, adds references to third party packages supplying common functionality.
+* Adds dependencies.
+* Updates packages and dependencies.
+
+Tools > NuGet Package Manager > Manage NuGet Packages for Solution ... > Manage NuGet Packages Dialog Tools > NuGet Package Manager > Package Manager Console
+* Install-Package elmah
+* Update-Package elmah
+
+`packages.config` file keeps track of packages, dependencies and versions.
 
 
-Package Management with NuGet (CS-ASP_066)
-===========================================
-Package Manager - installs files, folders, adds references to third party
-packages supplying common functionality.
-Adds dependencies.
-Updates packages and dependencies.
-Tools > NuGet Package Manager > Manage NuGet Packages for Solution ... >
-Manage NuGet Packages Dialog
-Tools > NuGet Package Manager > Package Manager Console
-Install-Package elmah
-Update-Package elmah
-packages.config file keeps track of packages, dependencies and versions.
-
-
-
-
-NuGet No-Commit Workflow (CS-ASP_067)
-======================================
+## NuGet No-Commit Workflow
 To restore deleted packages at comppile:
 Solution Explorer > Right-click Solution > Enable NuGet Package Restore
-Adds a .nuget folder in the project.
-Or, go to the Manage NuGet Packages dialog and click the Restore button at
-the top (yellow area).
+* Adds a .nuget folder in the project.
+
+Or, go to the Manage NuGet Packages dialog and click the Restore button at the top (yellow area).
 
 
-
-
-Introduction to the Twitter Bootstrap CSS Framework (CS-ASP_068)
-==================================================================
+## Introduction to the Twitter Bootstrap CSS Framework
 Add:
+```xml
 <link href="Content/bootstrap.min.css" rel="stylesheet" />
 <script src="Scripts/jquery-2.1.3.min.js"></script>
 <script src="Scripts/bootstrap.min.js"></script>
+```
 Complete Reference:
-http://getbootstrap.com/css/
+```xml
 <div class="container">
 <div class="row">
 <div class="col-md-8 col-sm-6 col-xs-8">
 <div class="form-group">
 <label>TextBox: </label>
 <asp:TextBox ID="testTextBox" runat="server" CssClass="form-control">
-<asp:Button ID="testButton" runat="server" Text="Test" CssClass="btn btn-lg
-btn-primary" />
+<asp:Button ID="testButton" runat="server" Text="Test" CssClass="btn btn-lg btn-primary" />
+```
+
+More: http://getbootstrap.com/css/
 
 
-
-
-Mapping Enum Types to Entity Properties in the Entity Framework Designer (CS-ASP_069)
-=====================================================================================
+## Mapping Enum Types to Entity Properties in the Entity Framework Designer
 Enums have implicit numeric indices
-
+```cs
 public enum BallType 
 {
     Baseball = 0,
     Basketball = 1,
     Football = 2
 }
-
+```
 You can change the "seed":
+```cs
 // Implies 1, 2, 3
 public enum BallType 
 {
@@ -1053,24 +983,20 @@ public enum BallType
     Basketball,
     Football
 }
+```
 
 The Entity Framework Designer maps enums to int data types.
 In Entity Data Model diagram (edmx)
 - Right-click Column
 - Select Convert to Enum
 - In the Add Enum Type dialog, either:
--- Select Reference external type, enter namespace + type, or...
--- Enter Enum Type Name, enter Members and optional Values
+    - Select Reference external type, enter namespace + type, or...
+    - Enter Enum Type Name, enter Members and optional Values
 
 
-
-
-Deploying the App to Microsoft Azure App Services Web Apps (CS-ASP_070)
-=======================================================================
+## Deploying the App to Microsoft Azure App Services Web Apps
 Solution Explorer > Right-click Project Name > Publish ...
-MAKE SURE YOU DELETE THE PUBLISHSETTINGS BEFORE DISTRIBUTING YOUR SOURCE
-CODE TO OTHERS!!!
+**MAKE SURE YOU DELETE THE PUBLISH SETTINGS BEFORE DISTRIBUTING YOUR SOURCE CODE TO OTHERS!!!**
 
-
-
-From <https://courses.devu.com/courses/take/cs-fundamentals-via-asp-net-web-applications/texts/406531-cs-asp-cheatsheet> 
+From:
+https://courses.devu.com/courses/take/cs-fundamentals-via-asp-net-web-applications/texts/406531-cs-asp-cheatsheet
