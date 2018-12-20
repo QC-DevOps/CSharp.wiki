@@ -6,10 +6,10 @@
 * bool => true or false (defaults to false)
 
 More: http://is.gd/data_types
-
-
-
-
+<br/>
+<br/>
+<br/>
+<br/>
 ## Data Type Conversion
 Implicit conversions - smaller type to larger type without data loss, "upcasting"
 
