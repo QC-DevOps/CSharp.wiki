@@ -288,33 +288,47 @@ if (myMethod("Some required text", out myValue)) return "Hello World!";
 
 ## Manipulating Strings
 Escape double quotes
-* `string myString = "This is a double quote: \".";`
+* Example: `string myString = "This is a double quote: \".";`
 
 Accessing a specific char
-* `myString[2]`
+* Example: `myString[2]`
 
-`StartsWith()`, `EndsWith()`, `Contains()` checks to see if a given string has a set of characters beginning, end or somewhere inside. Return true / false.
+Check to see if a given string has a set of characters beginning, end or somewhere inside. Return true / false.
+* `StartsWith()`
+* `EndsWith()`
+* `Contains()`
 
-`IndexOf()` finds the index for one string inside of another string.
-* `int myIndex = myString.IndexOf("howdy");`
+Find the index for one string inside of another string.
+* Example: `int myIndex = myString.IndexOf("howdy");`
 
-`Insert()`, `Remove()` insert adds characters starting at a given index. Remove removes characters starting at a given index, and all the way through the length you input.
+Insert adds characters starting at a given index. Remove removes characters starting at a given index, and all the way through the length you input.
+* `Insert()`
+* `Remove()`
 
-`Substring()` retrieves characters beginning at a given index all the way through the length you input.
+Retrieves characters beginning at a given index all the way through the length you input.
+* `Substring()`
 
-`Trim()`, `TrimStart()`, `TrimEnd()` removes space characters both, or just the start or the end of the string.
+Remove space characters both, or just the start or the end of the string.
+* `Trim()`
+* `TrimStart()`
+* `TrimEnd()`
 
-`PadLeft()`, `PadRight()` allows you to specify a length for a string and a character to pad the string with if its length is less than the specified length. Notice that we're inputting a char, not a string, therefore we have to use a single quote ' not a double quote ".
-* `myString = someValue.PadLeft(10, '#');`
+Allows you to specify a length for a string and a character to pad the string with if its length is less than the specified length. Notice that we're inputting a char, not a string, therefore we have to use a single quote ' not a double quote ".
+* `PadLeft()`
+* `PadRight()` 
+* Example: `myString = someValue.PadLeft(10, '#');`
 
-`ToUpper()`, `ToLower()` **Important!** Compares two strings regardless of the case, beacuse in C#, two strings with different cases are NOT equal.
+**Important!** - Compares two strings regardless of the case, beacuse in C#, two strings with different cases are NOT equal.
+* `ToUpper()`
+* `ToLower()`
 
-`Replace()` replaces every occurance of one string with some other string. 
-* `myString.Replace("$$$", myValue);`
+Replace every occurance of one string with some other string.
+* `Replace()`
+* Example: `myString.Replace("$$$", myValue);`
 
-`Split()` Take a string and split it into many strings and store them in a string array.
-* `string[] names = myString.Split(';');`
-
+Take a string and split it into many strings and store them in a string array.
+* `Split()`
+* Example: `string[] names = myString.Split(';');`
 
 Concatenating strings
 * StringBuilder - memory efficient way of concatenating strings.
