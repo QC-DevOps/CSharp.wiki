@@ -4,6 +4,7 @@
 * int => 2 billion to -2 billion (defaults to 0)
 * double => fractional value (defaults to 0.0)
 * bool => true or false (defaults to false)
+
 More: http://is.gd/data_types
 
 
@@ -13,15 +14,15 @@ Implicit conversions - smaller type to larger type without data loss, "upcasting
 Explicit conversions - require developer intervention, possibility of data loss, "downcasting", either in the form of cast or using a helper method.
 
 * Casting numbers:
-```csharp
+```cs
 int myInteger = (int)myDouble;
 ```
 * Numbers to strings:
-```csharp
+```cs
 string myString = myInteger.ToString();
 ```
 * String to Numbers:
-```csharp
+```cs
 int myInteger = int.Parse(myString);
 ```
 More: http://is.gd/datatype_conversion
@@ -39,7 +40,7 @@ Beware of down casting (you'll lose precision)
 Beware of overflow (use bigger types)
 
 * To make overflow throw an exception:
-```css
+```cs
 checked
 {
     // some arithmetic operation
@@ -65,7 +66,7 @@ If Statements:
 * Conditional if ... else if ... else Statement
 * = Assignment
 * == Equality
-```css
+```cs
 if (a == b)
 {
     // execute when the expression is true
@@ -76,7 +77,7 @@ else
 }
 ```
 ... or ... evaluate other mutually exclusively options:
-```css
+```cs
 if (a == b) { // some code }
 else if (a == c) { // some code }
 else if (a == d) { // some code }
@@ -88,7 +89,9 @@ else { // catch all }
 
 ## Conditional Ternary Operator
 Shortcut for evaluating an expression and returning a result.
-* `result = (a == b) ? "Equal" : "Not Equal";`
+```cs
+result = (a == b) ? "Equal" : "Not Equal";
+```
 
 
 ## Comparison and Logical Operator
@@ -185,9 +188,15 @@ Same as single dimensional ... just requires more indexes (in dimensions) to get
 
 
 ## Changing the Length of an Array
-Arrays are immutable = cannot be changed in memory HOWEVER .NET Framework providers helper methods to resize an array ... creates a new array and copies the old values into it. `Array.Resize(ref myArray, myArray.Length + 1);`
+Arrays are immutable = cannot be changed in memory HOWEVER .NET Framework providers helper methods to resize an array ... creates a new array and copies the old values into it. 
+```cs
+Array.Resize(ref myArray, myArray.Length + 1);
+```
 
-Get the highest index, 0 = dimension we want to retrieve the upper boundary for Arrays. `int highestIndex = myArray.GetUpperBound(0);`
+Get the highest index, 0 = dimension we want to retrieve the upper boundary for Arrays. 
+```cs
+int highestIndex = myArray.GetUpperBound(0);
+```
 
 Other helper methods
 * `myArray.Sum()`
@@ -201,7 +210,7 @@ Other helper methods
 ## Looping with the for Iteration Statement
 Snippet: `for [tab] [tab]` Then you can tab through the replaceable bits, hit enter to start writing code in the code block body.
 
-```css
+```cs
 for (int i = 0; i < 10; i++)
 {
     // Your code here
@@ -213,7 +222,7 @@ for (int i = 0; i < 10; i++)
 * 2nd part - condition, can be any expression that equates to a bool
 * 3rd part - increment `i++` / decrement `i--`, can step more than 1 using `+=`,
 
-```css
+```cs
 string[] names = new string[] { "Wolverine", "Cyclops", "Professor X", "Phoenix" };
 for (int i = 0; i < names.Length; i++)
 {
@@ -230,14 +239,14 @@ for (int i = 0; i < names.Length; i++)
 
 ## Looping with the while and do ... while Iteration Statements
 Returns a value between 1 and 100
-```css
+```cs
 Random randon = new Random(); 
 random.Next(lowerBounds, upperBounds)
 random.Next(1, 100);
 ```
 
 If someExpression is already false, this will never execute
-```css
+```cs
 while(someExpression) 
 {
     // Code that would affect whether
@@ -246,7 +255,7 @@ while(someExpression)
 ```
 
 If someExpression is already false, this will run AT LEAST ONCE
-```css
+```cs
 do {
     // Code that would affect whether
     // someExpression is true or false
@@ -262,7 +271,9 @@ do {
 ## Creating Optional Parameters
 Optional parameters provide default values when you define the method. So, if you don't supply a value, the default will be used.
 
-`private void myMethod(string myRequiredParam, int myOptionalParam = 1, int myOtherOptionalParam = 5);`
+```cs
+private void myMethod(string myRequiredParam, int myOptionalParam = 1, int myOtherOptionalParam = 5);
+```
 
 * Can be called ... `myMethod("Hello Required Param!");`
 * or ... `myMethod("Hello Required Param!", 100);`
@@ -275,7 +286,7 @@ You cannot skip an optional parameter
 ## Passing Named Arguments Into Input Parameters
 Allow us to send in parameter arugments OUT OF ORDER! We just prefix the input parameter argument with the name of the parameter we're passing in, a colon, then the value.
 
-```css
+```cs
 myMethod(myOtherOptionalParam: 500, myRequiredParam: "Hello Required PAram", myOptionalParam: 100);
 ```
 
@@ -285,7 +296,7 @@ You still have to pass in REQUIRED parameters.
 ## Creating Methods with Output Parameters
 Allows you to return a value the normal way AND return a value via a method parameter
 
-```css
+```cs
 private bool myMethod(string myRequiredParam, out int myOptionalParam) { }
 int myValue = 0;
 if (myMethod("Some required text", out myValue)) return "Hello World!";
@@ -371,18 +382,18 @@ Therefore you can use them anywhere you use other
 data types (like as input parameters or return
 values from a method.)
 
-```csharp
+```cs
 class Car { }
 ```
 
 Auto Implemented Properties - simple properties
-```csharp
+```cs
 prop [tab] [tab] [enter] [enter]
 ```
 
 this keyword - Access a member ofthe current instance
 of the class.
-```csharp
+```cs
 public void MyMethod()
 {
     this.Year = 1976;
@@ -459,7 +470,7 @@ applications.
 
 You must reference class names by their full name:
 
-```csharp
+```cs
 System.Text.Stringbuilder sb = new System.Text.StringBuilder();
 ```
 
@@ -467,12 +478,12 @@ System.Text.Stringbuilder sb = new System.Text.StringBuilder();
 instruct the compiler to look in those namespaces to find the class
 that is referenced.
 
-```csharp
+```cs
 using System.Text;
 ```
 . . .
 
-```csharp
+```cs
 StringBuilder sb = new StringBuilder();
 ```
 You must always do this if the code you're writing is outside of
@@ -485,41 +496,32 @@ Poject name in Solution Explorer, select Properties ...)
 
 
 
-Creating Class Libraries and Adding Reference to Assemblies (CS-ASP_041)
-========================================================================
-Class Library project - creates a .dll that can be referenced in other
-projects.
-Add a Reference - the FCL is split into tiny pieces, and you must reference
-the assemblies that contain the parts of the library you want to use.
-Right-click project's References node in Solution Explorer, select Add
+## Creating Class Libraries and Adding Reference to Assemblies
+Class Library project - creates a .dll that can be referenced in other projects.
+
+Add a Reference - the FCL is split into tiny pieces, and you must reference the assemblies that contain the parts of the library you want to use. Right-click project's References node in Solution Explorer, select Add
 Reference
 
 
+## Accessibility Modifiers, Fields and Properties
 
+* Public - Class or member can be accessed by any code
+* Private - Class or member can only be accessed by parent class
+* Protected - Class or member can only be accessed by parent class or derived class
+* Internal - Class or member can only be accessed by code inside the same * assembly
 
-Accessibility Modifiers, Fields and Properties (CS-ASP_042)
-============================================================
-http://v.gd/access
-Public - Class or member can be accessed by any code
-Private - Class or member can only be accessed by parent class
-Protected - Class or member can only be accessed by parent class or derived
-class
-Internal - Class or member can only be accessed by code inside the same
-assembly
+* Classes are internal by default
+* Methods and properties are private by default
 
-Classes are internal by default
+Encapsulation - hiding implementation behind npublic interfaces, reduces coupling increases plug-ability / resuability, maintainability, etc.
 
-Methods and properties are private by default
+Private fields have two purposes:
+1. Reference to object or variable that used for internal implementation of class
+1. Hold the state of an object, backing field for public property
 
-Encapsulation - hiding implementation behind npublic interfaces, reduces
-coupling increases plug-ability / resuability, maintainability, etc.
+`propfull [tab] [tab]`
 
-private fields have two purposes:
-(1) reference to object or variable that used for internal implementation of
-class
-(2) hold the state of an object, backing field for public property
-
-propfull [tab] [tab]
+```cs
 private int myField;
 public int MyProperty
 {
@@ -532,15 +534,20 @@ public int MyProperty
         // tell the caller that they can't do this
     }
 }
+```
 
 Full property definition and private fields to control
 access to private fields / state of the object.
 
-propg [tab] [tab]
+`propg [tab] [tab]`
+
+```cs
 public int MyProperty { get; private set; }
+```
+
 Restricts setting of property to just the class' internal implementation
 
-
+More: http://v.gd/access
 
 
 Creating Constructor Methods (CS-ASP_043)
