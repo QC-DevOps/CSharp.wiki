@@ -9,7 +9,6 @@ More: http://is.gd/data_types
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Data Type Conversion
@@ -30,7 +29,6 @@ string myString = myInteger.ToString();
 int myInteger = int.Parse(myString);
 ```
 More: http://is.gd/datatype_conversion  
-<br/>
 <br/>
 <br/>
 <br/>
@@ -55,7 +53,6 @@ checked
     // that could potentially overflow
 }
 ```
-<br/>
 <br/>
 <br/>
 <br/>
@@ -100,7 +97,6 @@ else { // catch all }
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Conditional Ternary Operator
@@ -108,7 +104,6 @@ Shortcut for evaluating an expression and returning a result.
 ```cs
 result = (a == b) ? "Equal" : "Not Equal";
 ```
-<br/>
 <br/>
 <br/>
 <br/>
@@ -126,7 +121,6 @@ Logical Operators are used to combine multiple expressions / evaluation
 * `&&` - AND
 * `||` - OR
 * Combine with parenthesis `( )` for order of precendence  
-<br/>
 <br/>
 <br/>
 <br/>
@@ -165,7 +159,6 @@ myDateTime.AddHours(3).AddMinutes(-5).ToString()
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Working with Spans of Time
@@ -187,7 +180,6 @@ myAge.Seconds
 myTimeSpan.TotalDays // double
 myTimeSpan.TotalHours // double
 ```
-<br/>
 <br/>
 <br/>
 <br/>
@@ -218,7 +210,6 @@ String.Format("Total: {0:C}", totalAmount); // $50,000.00
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Single Dimensional Arrays
@@ -244,7 +235,6 @@ myArray[0] = myString; // Sets first element
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Multi-Dimensional Arrays
@@ -255,7 +245,6 @@ int[,,] rubicsCube = new int[3,3,3] // contains 27 elements
 rubicsCube[0,1,2] = 42;
 myInteger = rubicsCube[0,1,2];
 ```
-<br/>
 <br/>
 <br/>
 <br/>
@@ -281,7 +270,6 @@ myArray.Average();
 Array.Sort(myArray);
 Array.Reverse(myArray);
 ```
-<br/>
 <br/>
 <br/>
 <br/>
@@ -319,7 +307,6 @@ for (int i = 0; i < names.Length; i++)
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Looping with the while and do ... while Iteration Statements
@@ -349,13 +336,11 @@ do {
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Creating Overloaded Methods
 * Different METHOD SIGNATURE, but same basic function.
 * METHOD SIGNATURE ... the number and type of parameters Can have different return types.
-<br/>
 <br/>
 <br/>
 <br/>
@@ -381,7 +366,6 @@ myMethod("Hello Required Param!", , 500); // ERROR
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Passing Named Arguments Into Input Parameters
@@ -395,7 +379,6 @@ You still have to pass in REQUIRED parameters.
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Creating Methods with Output Parameters
@@ -406,7 +389,6 @@ private bool myMethod(string myRequiredParam, out int myOptionalParam) { }
 int myValue = 0;
 if (myMethod("Some required text", out myValue)) return "Hello World!";
 ```
-<br/>
 <br/>
 <br/>
 <br/>
@@ -461,7 +443,6 @@ Concatenating strings
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Introduction to Classes and Objects
@@ -511,7 +492,6 @@ public void MyMethod()
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Creating Class Files, Creating Cohesive Classes and Code Navigation
@@ -521,7 +501,6 @@ public void MyMethod()
 
 To achieve high cohesion, a rule of thumb: try to make your classes fit on
 one "screen" of your IDE (no scrolling required)
-<br/>
 <br/>
 <br/>
 <br/>
@@ -561,7 +540,6 @@ See: "deterministic finalization".
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Understanding the .NET Framework and Compilation
@@ -583,7 +561,6 @@ then a second compilation JIT
 
 * An optimized version of the assembly for the specific hardware and software. 
 Happens at first request on that computer.
-<br/>
 <br/>
 <br/>
 <br/>
@@ -620,7 +597,6 @@ Poject name in Solution Explorer, select Properties ...)
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Creating Class Libraries and Adding Reference to Assemblies
@@ -628,7 +604,6 @@ Class Library project - creates a .dll that can be referenced in other projects.
 
 Add a Reference - the FCL is split into tiny pieces, and you must reference the assemblies that contain the parts of the library you want to use. Right-click project's References node in Solution Explorer, select Add
 Reference
-<br/>
 <br/>
 <br/>
 <br/>
@@ -682,7 +657,6 @@ More: http://v.gd/access
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Creating Constructor Methods
@@ -697,7 +671,6 @@ public class Foo
 }
 ```
 Whether you define it or not, there's a default constructor. You can override the default (no input parameters) or overload the constructor to allow the user to set the new instance to a valid state.
-<br/>
 <br/>
 <br/>
 <br/>
@@ -716,7 +689,6 @@ Choose long, memorable, understandable names that convey meaning / intent.
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Static versus Instance Members
@@ -726,7 +698,6 @@ Instance member - must create an instance w/ new keyword to call methods and pro
 Classes can be decaoted w/ static keyword ... all members must be static, can't create a new instance of that class, `System.Math`
 
 More: http://v.gd/static
-<br/>
 <br/>
 <br/>
 <br/>
@@ -762,7 +733,6 @@ Car myCar = cars.ElementAt(1); // Return 2nd car in the collection
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Object Initializers
@@ -776,7 +746,6 @@ Car car1 = new Car() { Make = "BMW", Model = "528i", Year = 2010, Color =
 cars.Add(new Car() { Make = "BMW", Model = "528i", Year = 2010, Color =
 "Black" });
 ```
-<br/>
 <br/>
 <br/>
 <br/>
@@ -794,7 +763,6 @@ List<Car> cars = new List<Car>()
     new Car{Make="Ford", Model="Escape", Color="White", Year=2010},
 };
 ```
-<br/>
 <br/>
 <br/>
 <br/>
@@ -834,7 +802,6 @@ if (cars.Remove("V345"))
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Looping with the foreach Iteration Statement
@@ -847,7 +814,6 @@ foreach (Car car in cars)
     result += car.Make;
 }
 ```
-<br/>
 <br/>
 <br/>
 <br/>
@@ -877,7 +843,6 @@ Rules:
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Creating GUIDs
@@ -885,7 +850,6 @@ Globally Unique Identifier
 ```cs
 System.Guid newGuid = System.Guid.NewGuid();
 ```
-<br/>
 <br/>
 <br/>
 <br/>
@@ -912,7 +876,6 @@ if (Enum.TryParse("Doctor", out occupation))
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Creating Constants with the const Keyword
@@ -922,7 +885,6 @@ Define const at local or field.
 ```cs
 const double valueOfPi = 3.14;
 ```
-<br/>
 <br/>
 <br/>
 <br/>
@@ -948,7 +910,6 @@ swtich (whatIDo)
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## First Pass at the Separation of Concerns Principle
@@ -964,7 +925,6 @@ MyApplication (Solution name)
 - MyApplication.Presentation (.Web, etc. presentation project)
 - MyApplication.Domain (domain / business rules project)
 - MyApplication.Persistence (.Data, .DB persistence project)
-<br/>
 <br/>
 <br/>
 <br/>
@@ -993,7 +953,6 @@ finally
     // optional ... clean up
 }
 ```
-<br/>
 <br/>
 <br/>
 <br/>
@@ -1028,7 +987,6 @@ void Application_Error(object sender, EventArgs e)
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Understanding Custom Exceptions
@@ -1040,7 +998,6 @@ public class MyCustomException : Exception
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Creating a Database in Visual Studio 2013
@@ -1049,7 +1006,6 @@ LocalDb - Local dev-only version of SQL Server
 
 SQL Server Data Tools (SSDT) - Tools to create and manage SQL Server databases from Visual Studio.
 
-<br/>
 <br/>
 <br/>
 <br/>
@@ -1068,7 +1024,6 @@ var dbCustomers = db.Customers;
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Displaying the DbSet Result in an ASP.NET GridView
@@ -1079,7 +1034,6 @@ Must call `ToList()` on a DbSet to bind to a databound control.
 gridControl.DataSource = dbCustomers.ToList();
 gridControl.DataBind();
 ```
-<br/>
 <br/>
 <br/>
 <br/>
@@ -1108,13 +1062,11 @@ protected void GridView1_RowCommand(object sender, GridViewCommandEventArgs e)
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Using a Tools-Centric Approach to Building a Database Application
 Tools-Centric approach / workflow = Use Visual Sudio's designers, tools, etc. to build applications w/ minimal code. Great for small, departmental apps with very little business logic,change is not anticipated and there's a tight timeframe.
 
-<br/>
 <br/>
 <br/>
 <br/>
@@ -1129,7 +1081,6 @@ another to avoid a leaky abstraction.
 Ex. I don't want Entity Framework leaking out of persistence because other 
 layers would be dependent on it!
 
-<br/>
 <br/>
 <br/>
 <br/>
@@ -1150,7 +1101,6 @@ Lambda Expression - "mini methods"
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Package Management with NuGet
@@ -1167,7 +1117,6 @@ Tools > NuGet Package Manager > Manage NuGet Packages for Solution ... > Manage 
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## NuGet No-Commit Workflow
@@ -1177,7 +1126,6 @@ Solution Explorer > Right-click Solution > Enable NuGet Package Restore
 
 Or, go to the Manage NuGet Packages dialog and click the Restore button at the top (yellow area).
 
-<br/>
 <br/>
 <br/>
 <br/>
@@ -1203,7 +1151,6 @@ Complete Reference:
 
 More: http://getbootstrap.com/css/
 
-<br/>
 <br/>
 <br/>
 <br/>
@@ -1240,14 +1187,12 @@ In Entity Data Model diagram (edmx)
 <br/>
 <br/>
 <br/>
-<br/>
 
 
 ## Deploying the App to Microsoft Azure App Services Web Apps
 Solution Explorer > Right-click Project Name > Publish ...
 
 **MAKE SURE YOU DELETE THE PUBLISH SETTINGS BEFORE DISTRIBUTING YOUR SOURCE CODE TO OTHERS!!!**
-<br/>
 <br/>
 <br/>
 <br/>
