@@ -58,7 +58,7 @@
 1. At the top between `<PropertyGroup>` and `</PropertyGroup>` paste the following code `<GenerateDocumentationFile>true</GenerateDocumentationFile>`
 1. Scroll to bottom of the config.
 1. Between `<Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />` and `<PropertyGroup>` paste the following code 
-```css
+```xml
 <Target Name="PostBuildMacros">
     <GetAssemblyIdentity AssemblyFiles="$(TargetPath)">
         <Output TaskParameter="Assemblies" ItemName="Targets"/>
@@ -69,7 +69,7 @@
 </Target>
 ```
 13. Between `<PropertyGroup>` and `<PostBuildEvent>nuget pack "$(ProjectPath)"` paste the following code 
-```css
+```xml
 <PostBuildEventDependsOn>
     $(PostBuildEventDependsOn);
     PostBuildMacros;
